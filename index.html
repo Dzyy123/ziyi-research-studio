@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" sizes="32x32" href="/ziyi-research-studio/assets/brand/ziyi-ding-icon-32-v2.png" />
@@ -7,14 +7,75 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/ziyi-research-studio/assets/brand/ziyi-ding-icon-180-v1.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#e9e6de" />
-    <title>Ziyi Ding · Causality, Embodied Intelligence & a Little Life</title>
-    <meta name="description" content="Ziyi Ding, Ph.D. student at Tsinghua University. Research in embodied intelligence, causal discovery, and reliable machine reasoning." />
+    <title>Ziyi Ding · Causality, Embodied Intelligence &amp; a Little Life</title>
+    <meta
+      name="description"
+      content="Ziyi Ding (丁子毅), Ph.D. student at Tsinghua University (SIGS). Research in embodied intelligence, world models, causal discovery, and reliable machine reasoning."
+    />
+    <link rel="canonical" href="https://dzyy123.github.io/" />
+
+    <!-- Open Graph / WeChat / Slack / X social preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ziyi Ding · Research Studio" />
+    <meta property="og:title" content="Ziyi Ding · Causality, Embodied Intelligence &amp; a Little Life" />
+    <meta
+      property="og:description"
+      content="Ph.D. student at Tsinghua University. Research in embodied intelligence, causal world models, causal discovery, and reliable machine reasoning."
+    />
+    <meta property="og:url" content="https://dzyy123.github.io/" />
+    <meta property="og:image" content="https://dzyy123.github.io/assets/brand/og-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ziyi Ding Interactive 3D Research Studio" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ziyi Ding · Causality, Embodied Intelligence &amp; a Little Life" />
+    <meta
+      name="twitter:description"
+      content="Ph.D. student at Tsinghua University. Research in embodied intelligence, causal world models, and reliable machine reasoning."
+    />
+    <meta name="twitter:image" content="https://dzyy123.github.io/assets/brand/og-preview.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ziyi Ding",
+        "alternateName": "丁子毅",
+        "jobTitle": "Ph.D. Student in Data Science and Information Technology",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Tsinghua University (Shenzhen International Graduate School)"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Tongji University"
+        },
+        "email": "mailto:dingzy25@mails.tsinghua.edu.cn",
+        "url": "https://dzyy123.github.io/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=1KeE6PsAAAAJ",
+          "https://github.com/Dzyy123",
+          "https://dzyy123.github.io/ziyi-research-studio/"
+        ]
+      }
+    </script>
+
+    <!-- Editorial typography: Newsreader (optical-size serif) + Inter (UI sans); CJK uses PingFang SC -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Ultra&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Archivo+Black&family=Alfa+Slab+One&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;600;900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
 
     <!--
       资源请求失败报告（整改方案 §4.3）：
@@ -38,16 +99,9 @@
         true,
       )
     </script>
-
-    <!--
-      首屏关键预加载。**唯一事实来源是 src/experience/assetManifest.ts 里
-      preload: true 的条目**，两边必须一一对应；开发模式下
-      auditPreloadLinks() 会校验漂移，并确认 URL 真的返回 image/*
-      而不是被 SPA fallback 用 HTML 冒充 200。
-    -->
-    <script type="module" crossorigin src="/ziyi-research-studio/assets/index-CF-E95zU.js"></script>
+    <script type="module" crossorigin src="/ziyi-research-studio/assets/index-CvYAjmeF.js"></script>
     <link rel="modulepreload" crossorigin href="/ziyi-research-studio/assets/vanilla-xeC3YXKq.js">
-    <link rel="stylesheet" crossorigin href="/ziyi-research-studio/assets/index-DLPA9THC.css">
+    <link rel="stylesheet" crossorigin href="/ziyi-research-studio/assets/index-D7ELpkfZ.css">
   </head>
   <body>
     <div id="root"></div>
