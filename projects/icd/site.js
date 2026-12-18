@@ -576,7 +576,7 @@
       sib3Tag: "预印本 · 2026",
       sib3Title: "EgoLAM",
       sib3Desc: "从手部与头部运动学习第一视角潜动作。",
-      sib4Tag: "arXiv 2026",
+      sib4Tag: "ICLR 2027",
       sib4Title: "Traj-LeWM",
       sib4Desc: "融合路径代价的轨迹感知世界模型规划。",
       footAuthor: "丁子毅 (Ziyi Ding) · 清华大学",

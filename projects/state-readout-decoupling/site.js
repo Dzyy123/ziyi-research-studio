@@ -511,7 +511,7 @@
       sib1Tag: "AAAI 2027",
       sib1Title: "State–Readout Decoupling",
       sib1Desc: "切断读出回流的时域隐状态世界模型滚动。",
-      sib2Tag: "arXiv 2026",
+      sib2Tag: "ICLR 2027",
       sib2Desc: "基于全轨迹代价的路径感知世界模型规划。",
       sib3Tag: "ECCV 2026",
       sib3Title: "CausalVAE 插件",

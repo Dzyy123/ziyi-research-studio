@@ -237,14 +237,15 @@
       navResults: "结果",
       navFigures: "图表",
       navCite: "引用",
-      navPaper: "预印本 ↗",
+      navPaper: "论文 ↗",
+      statusBadge: "ICLR 2027",
       topicBadge: "世界模型规划 · Franka 真机",
       fullTitle: "基于潜轨迹代价的路径感知世界模型规划",
       authorNotes: "* 共同第一作者。† 通讯作者。",
       affilSummary: "作者单位",
       heroLead:
         "终点距离看不见中间过程。Traj-LeWM 引入不到 1M 参数的偏好学习潜轨迹代价（LTC），同步塑形视觉编码器并重排 CEM 候选路径。",
-      btnPaper: "预印本 PDF ↗",
+      btnPaper: "论文 PDF ↗",
       btnExplorer: "实验数据",
       btnCite: "BibTeX",
       stageEyebrow: "交互式 CEM 竞技场",
@@ -287,6 +288,7 @@
         "<strong>轻量端到端定位：</strong>LTC 不依赖外部视觉预训练；在 Two-Room 上冻结 DINOv2 特征仍具优势（100% vs. 94%）。",
       scopeP2:
         "<strong>真机样本量：</strong>Franka FR3 的 20 组配对结果定位为物理可行性的初步证据。",
+      bibHead: "BibTeX · ICLR 2027",
       morePages: "系列科研主页",
     },
   };

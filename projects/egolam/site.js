@@ -540,7 +540,7 @@
       sib1Tag: "预印本 · 2026",
       sib1Title: "EgoLAM",
       sib1Desc: "从手部与头部运动学习第一视角潜动作。",
-      sib2Tag: "arXiv 2026",
+      sib2Tag: "ICLR 2027",
       sib2Title: "Traj-LeWM",
       sib2Desc: "融合路径代价的轨迹感知世界模型规划。",
       sib3Tag: "ECCV 2026",
